@@ -12,10 +12,6 @@ def check_validity_anagram(f_s, s_s):
 
         return isValid_p
 
-    if(f_s.strip() == s_s.strip()):
-
-        return True
-
     f_s_char_count = {}
 
     s_s_char_count = {}
