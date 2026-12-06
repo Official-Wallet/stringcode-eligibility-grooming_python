@@ -18,11 +18,11 @@ def check_validity_anagram(f_s, s_s):
 
     for i in range(0, len(f_s), 1):
 
-        f_s_char_count[f_s[i]] = (0 if f_s_char_count.get(f_s[i]) == None else f_s_char_count[f_s[i]]) + 1
+        f_s_char_count[f_s[i]] = (0 if f_s_char_count.get(f_s[i]) is None else f_s_char_count[f_s[i]]) + 1
 
     for i in range(0, len(s_s), 1):
 
-        s_s_char_count[s_s[i]] = (0 if s_s_char_count.get(s_s[i]) == None else s_s_char_count[s_s[i]]) + 1
+        s_s_char_count[s_s[i]] = (0 if s_s_char_count.get(s_s[i]) is None else s_s_char_count[s_s[i]]) + 1
 
     for key in f_s_char_count.keys():
 
